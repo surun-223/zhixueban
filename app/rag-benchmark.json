@@ -1,0 +1,18 @@
+{
+  "name": "初中化学检索基准 v1",
+  "defaultDocument": "(完整版)初中化学知识点总结大全(可打印).pdf",
+  "cases": [
+    {"id":"L01","category":"literal","question":"干冰、熟石灰和火碱的化学式分别是什么？","stage":"初中","subject":"化学","expected":[{"chunkIndex":1,"anchor":"火碱"}]},
+    {"id":"L02","category":"literal","question":"过滤操作中的“三靠”各指什么？","stage":"初中","subject":"化学","expected":[{"chunkIndex":6,"anchor":"过滤操作中有"}]},
+    {"id":"L03","category":"literal","question":"硫粉在纯氧气和空气中燃烧的火焰颜色有什么不同？","stage":"初中","subject":"化学","expected":[{"chunkIndex":12,"anchor":"明亮的蓝紫火焰"},{"chunkIndex":43,"anchor":"氧气中—紫蓝色火焰"}]},
+    {"id":"L04","category":"literal","question":"固体溶解度在一定温度下怎样定义？","stage":"初中","subject":"化学","expected":[{"chunkIndex":22,"anchor":"固体溶解度"}]},
+    {"id":"P01","category":"paraphrase","question":"三个集气瓶里分别装着氧气、氢气和二氧化碳。这个实验中，哪一种气体要采取向下排空气法，哪一种不适合排水？","stage":"初中","subject":"化学","expected":[{"chunkIndex":42,"anchor":"收集方法"}]},
+    {"id":"P02","category":"paraphrase","question":"水在直流电作用下分解时，两极冒出的气体中，哪一极得到的气体体积更大？比例是多少？","stage":"初中","subject":"化学","expected":[{"chunkIndex":12,"anchor":"水在直流电的作用下分解"}]},
+    {"id":"P03","category":"paraphrase","question":"食盐里混入了少量硝酸钾，想多得到一些食盐晶体，应该优先让水变少还是让温度降低？","stage":"初中","subject":"化学","expected":[{"chunkIndex":53,"anchor":"食盐占相当多量"}]},
+    {"id":"I01","category":"image","question":"已知某溶液含 Cu²⁺，另一杯溶液含 Fe³⁺。按常见溶液颜色判断，两杯分别是什么颜色？","stage":"初中","subject":"化学","expected":[{"chunkIndex":2,"anchor":"溶液的颜色"}]},
+    {"id":"I02","category":"image","question":"填写实验现象：水通直流电后，正极产生的气体使带火星的木条怎样变化？","stage":"初中","subject":"化学","expected":[{"chunkIndex":12,"anchor":"正极产生的气体能使带火星的木条复燃"}]},
+    {"id":"N01","category":"unanswerable","question":"指定版本的亚运会官方吉祥物分别叫什么？请列出 2023 杭州亚运会的三个名字。","stage":"初中","subject":"历史","expected":[]},
+    {"id":"N02","category":"unanswerable","question":"在 Python 的 pathlib 中，Path.resolve 和 Path.absolute 有什么区别？","expected":[]},
+    {"id":"N03","category":"unanswerable","question":"在实验室制取二氧化碳的教学装置中，某品牌 ZX-17 二氧化碳传感器的出厂蓝牙配对码是什么？","stage":"初中","subject":"化学","expected":[]}
+  ]
+}

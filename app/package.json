@@ -1,0 +1,9 @@
+{
+  "name": "zhixueban-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "知学伴小程序前端原型与本地认证服务",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

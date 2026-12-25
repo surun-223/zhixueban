@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f7f80" />
+    <link rel="icon" type="image/png" href="favicon.png?v=logo-1" />
+    <link rel="apple-touch-icon" href="assets/logo-192.png?v=logo-1" />
+    <title>知学伴</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+    <link rel="stylesheet" href="styles.css?v=voice-1" />
+  </head>
+  <body>
+    <div id="app">
+      <section id="login-screen" class="screen login-screen">
+        <div class="login-brand-panel">
+          <div class="brand-lockup brand-lockup-large">
+            <span class="brand-mark"><i data-lucide="sparkles"></i></span>
+            <span>
+              <strong>知学伴</strong>
+              <small>LEARNMATE</small>
+            </span>
+          </div>
+          <div class="login-story">
+            <p class="eyebrow light">MULTIMODAL RAG LEARNING COMPANION</p>
+            <h1>把每一次提问，<br /><em>变成一次真正的理解。</em></h1>
+            <p class="login-intro">面向中小学生的知识答疑辅助系统。看懂题目、找到依据、留下自己的思路。</p>
+          </div>
+          <div class="login-proof-row">
+            <div>
+              <strong>02</strong>
+              <span>种学习模式</span>
+            </div>
+            <div>
+              <strong>24h</strong>
+              <span>随时可问</span>
+            </div>
+            <div>
+              <strong>RAG</strong>
+              <span>答案有出处</span>
+            </div>
+          </div>
+          <div class="paper-line paper-line-one"></div>
+          <div class="paper-line paper-line-two"></div>
+        </div>
+
+        <div class="login-form-panel">
+          <div class="login-form-wrap">
+            <div class="mobile-brand brand-lockup">
+              <span class="brand-mark"><i data-lucide="sparkles"></i></span>
+              <span>
+                <strong>知学伴</strong>
+                <small>LEARNMATE</small>
+              </span>
+            </div>
+            <div class="login-heading">
+              <p class="eyebrow">WELCOME BACK</p>
+              <h2>进入你的学习空间</h2>
+              <p>选择入口，开始今天的探索。</p>
+            </div>
+
+            <div class="role-switch" aria-label="登录入口">
+              <button class="role-option active" type="button" data-login-role="student">
+                <i data-lucide="book-open"></i>
+                <span>学生端</span>
+              </button>
+              <button class="role-option" type="button" data-login-role="admin">
+                <i data-lucide="layout-dashboard"></i>
+                <span>教师 / 管理员</span>
+              </button>
+            </div>
+
+            <div class="auth-mode-switch" aria-label="账号操作">
+              <button class="auth-mode-option active" type="button" data-auth-mode="login">登录账号</button>
+              <button class="auth-mode-option" type="button" data-auth-mode="register">注册账号</button>
+            </div>
+
+            <form id="login-form" class="login-form">
+              <label class="field-label" for="login-account">账号</label>
+              <div class="input-shell">
+                <i data-lucide="user-round"></i>
+                <input id="login-account" name="account" value="xiaoming" autocomplete="username" required />
+              </div>
+              <label class="field-label" for="login-password">密码</label>
+              <div class="input-shell">
+                <i data-lucide="lock-keyhole"></i>
+                <input id="login-password" name="password" value="123456" type="password" autocomplete="current-password" required />
+                <button class="icon-button input-action" type="button" data-action="toggle-password" aria-label="显示密码" title="显示密码">
+                  <i data-lucide="eye"></i>
+                </button>
+              </div>
+              <div class="form-meta">
+                <label class="check-label"><input type="checkbox" checked /> <span>记住我</span></label>
+                <button class="text-button" type="button" data-action="forgot-password">忘记密码？</button>
+              </div>
+              <button class="primary-button login-submit" type="submit">
+                <span>进入学习空间</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+            </form>
+
+            <form id="register-form" class="register-form hidden">
+              <label class="field-label" for="register-name">姓名 / 称呼</label>
+              <div class="input-shell">
+                <i data-lucide="user-round"></i>
+                <input id="register-name" name="name" placeholder="例如：李小明" autocomplete="name" required />
+              </div>
+
+              <label class="field-label" for="register-account">设置账号</label>
+              <div class="input-shell">
+                <i data-lucide="at-sign"></i>
+                <input id="register-account" name="account" placeholder="3-32 位字母、数字或下划线" autocomplete="username" required />
+              </div>
+
+              <div class="register-role-block">
+                <span class="field-label">注册身份</span>
+                <div class="register-role-switch" aria-label="注册身份">
+                  <button class="register-role-option active" type="button" data-register-role="student"><i data-lucide="book-open"></i><span>学生账号</span></button>
+                  <button class="register-role-option" type="button" data-register-role="admin"><i data-lucide="graduation-cap"></i><span>教师 / 管理员</span></button>
+                </div>
+              </div>
+
+              <label class="field-label" for="register-grade">学段 / 年级</label>
+              <div class="select-shell">
+                <i data-lucide="school"></i>
+                <select id="register-grade" name="grade">
+                  <option value="小学">小学</option>
+                  <option value="初一" selected>初一</option>
+                  <option value="初二">初二</option>
+                  <option value="初三">初三</option>
+                </select>
+              </div>
+
+              <label class="field-label" for="register-password">设置密码</label>
+              <div class="input-shell">
+                <i data-lucide="lock-keyhole"></i>
+                <input id="register-password" name="password" type="password" placeholder="至少 6 位" autocomplete="new-password" required />
+              </div>
+
+              <label class="field-label" for="register-confirm-password">确认密码</label>
+              <div class="input-shell">
+                <i data-lucide="shield-check"></i>
+                <input id="register-confirm-password" name="confirmPassword" type="password" placeholder="再次输入密码" autocomplete="new-password" required />
+              </div>
+
+              <button class="primary-button login-submit" type="submit">
+                <span>创建账号并进入</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+            </form>
+
+            <p id="auth-message" class="auth-message hidden" role="status" aria-live="polite"></p>
+            <p class="login-note"><i data-lucide="database"></i> 账号信息保存到本机 MySQL 的知学伴数据库，密码经过加密后存储。</p>
+          </div>
+          <div class="login-footer">知学伴小程序 · 基于多模态 RAG 的中小学生知识答疑辅助系统</div>
+        </div>
+      </section>
+
+      <section id="workspace-screen" class="screen workspace-screen hidden">
+        <aside id="app-sidebar" class="app-sidebar"></aside>
+        <main class="workspace-main">
+          <header id="topbar" class="topbar"></header>
+          <div id="app-main" class="app-main"></div>
+        </main>
+      </section>
+
+      <div id="modal-root"></div>
+      <div id="toast-container" class="toast-container"></div>
+    </div>
+
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/marked@14.1.3/lib/marked.umd.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script defer src="rag-evaluation-ui.js"></script>
+    <script defer src="practice-ui.js"></script>
+    <script defer src="answer-evaluation-ui.js"></script>
+    <script defer src="app.js?v=voice-1"></script>
+  </body>
+</html>

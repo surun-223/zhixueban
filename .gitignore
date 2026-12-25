@@ -1,0 +1,24 @@
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+
+# 密钥与本地配置
+.env
+.env.*
+!.env.example
+
+# 运行时数据库与日志
+data/*.db
+data/*.db-shm
+data/*.db-wal
+*.log
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
